@@ -2,12 +2,10 @@
 
 using namespace std;
 int main() {
-    int N;
-    int i=1;
-    cin>>N;
-    while(N<=20) {
-        cout<<(N*i)<<endl;
-        i++;
+    int table = 1;
+    while(table<=20){
+        cout<<2*table<<" ";
+        table++;
     }
     return 0;
 }
