@@ -1,0 +1,1 @@
+//WAP to count a length of string class
