@@ -172,7 +172,7 @@ The repository will grow as I grow.
 
 ## ⚫ Phase 6 — Advanced Problem Solving
 
-* [ ] Bit Manipulation
+* [x] Bit Manipulation
 * [ ] Monotonic Stack
 * [ ] Advanced Binary Search
 * [ ] Advanced Graph Algorithms
